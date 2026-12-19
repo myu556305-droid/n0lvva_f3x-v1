@@ -1,0 +1,1569 @@
+-- hello made by n0lvva not sikd
+
+local KP = Instance.new("ScreenGui")
+local Frame = Instance.new("Frame")
+local BackgroundImage = Instance.new("ImageLabel")
+local DragBar = Instance.new("TextLabel")
+local TextLabel = Instance.new("TextLabel")
+local TextLabel_2 = Instance.new("TextLabel")
+local ScrollingFrame = Instance.new("ScrollingFrame")
+local TextButton = Instance.new("TextButton")
+local TextButton_2 = Instance.new("TextButton")
+local TextButton_3 = Instance.new("TextButton")
+local TextButton_4 = Instance.new("TextButton")
+local TextButton_5 = Instance.new("TextButton")
+local TextButton_6 = Instance.new("TextButton")
+local TextButton_7 = Instance.new("TextButton")
+local TextButton_8 = Instance.new("TextButton")
+local TextButton_9 = Instance.new("TextButton")
+local TextLabel_3 = Instance.new("TextLabel")
+local TextLabel_4 = Instance.new("TextLabel")
+local TextButton_10 = Instance.new("TextButton")
+local TextButton_11 = Instance.new("TextButton")
+local TextButton_12 = Instance.new("TextButton")
+local TextButton_13 = Instance.new("TextButton")
+local TextButton_14 = Instance.new("TextButton")
+local TextButton_15 = Instance.new("TextButton")
+local TextButton_16 = Instance.new("TextButton")
+local TextButton_17 = Instance.new("TextButton")
+local TextButton_18 = Instance.new("TextButton")
+local TextButton_19 = Instance.new("TextButton")
+local TextButton_20 = Instance.new("TextButton")
+local TextButton_21 = Instance.new("TextButton")
+local TextButton_22 = Instance.new("TextButton")
+local TextButton_23 = Instance.new("TextButton")
+local TextButton_24 = Instance.new("TextButton")
+local TextButton_25 = Instance.new("TextButton")
+local TextButton_26 = Instance.new("TextButton")
+local TextButton_27 = Instance.new("TextButton")
+local TextButton_28 = Instance.new("TextButton")
+local TextButton_29 = Instance.new("TextButton")
+local TextButton_30 = Instance.new("TextButton")
+local TextButton_31 = Instance.new("TextButton")
+local TextButton_32 = Instance.new("TextButton")
+local TextButton_33 = Instance.new("TextButton")
+local TextButton_34 = Instance.new("TextButton")
+local TextButton_35 = Instance.new("TextButton")
+local TextButton_36 = Instance.new("TextButton")
+local TextButton_37 = Instance.new("TextButton")
+local TextButton_38 = Instance.new("TextButton")
+local TextButton_39 = Instance.new("TextButton")
+local TextButton_40 = Instance.new("TextButton")
+local TextButton_41 = Instance.new("TextButton")
+local TextButton_42 = Instance.new("TextButton")
+local TextButton_43 = Instance.new("TextButton")
+local TextButton_44 = Instance.new("TextButton")
+local TextButton_45 = Instance.new("TextButton")
+local TextButton_46 = Instance.new("TextButton")
+local TextButton_47 = Instance.new("TextButton")
+local TextButton_48 = Instance.new("TextButton")
+local TextButton_49 = Instance.new("TextButton")
+local ResizeButton = Instance.new("TextButton")
+local TextLabel_5 = Instance.new("TextLabel")
+local TextLabel_6 = Instance.new("TextLabel")
+
+KP.Name = "KP"
+KP.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+KP.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+KP.ResetOnSpawn = false
+
+Frame.Parent = KP
+Frame.BackgroundColor3 = Color3.fromRGB(28, 18, 8)
+Frame.BorderColor3 = Color3.fromRGB(255, 170, 0)
+Frame.BorderSizePixel = 5
+Frame.Position = UDim2.new(0.395261258, 0, 0.220000000, 0)
+Frame.Size = UDim2.new(0, 314, 0, 420)
+Frame.ClipsDescendants = true
+
+BackgroundImage.Name = "BackgroundImage"
+BackgroundImage.Parent = Frame
+BackgroundImage.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+BackgroundImage.BackgroundTransparency = 1.000
+BackgroundImage.BorderColor3 = Color3.fromRGB(0, 0, 0)
+BackgroundImage.BorderSizePixel = 0
+BackgroundImage.Position = UDim2.new(0, 0, 0, 0)
+BackgroundImage.Size = UDim2.new(1, 0, 1, 0)
+BackgroundImage.ZIndex = 1
+BackgroundImage.Image = "rbxassetid://134852122786955"
+BackgroundImage.ImageTransparency = 0.35
+BackgroundImage.ScaleType = Enum.ScaleType.Stretch
+BackgroundImage.ImageColor3 = Color3.fromRGB(255, 255, 255)
+
+DragBar.Name = "DragBar"
+DragBar.Parent = Frame
+DragBar.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+DragBar.BackgroundTransparency = 1
+DragBar.BorderColor3 = Color3.fromRGB(0, 0, 0)
+DragBar.BorderSizePixel = 0
+DragBar.Position = UDim2.new(0, 0, 0, 0)
+DragBar.Size = UDim2.new(1, 0, 0, 30)
+DragBar.Font = Enum.Font.Unknown
+DragBar.Text = ""
+DragBar.TextColor3 = Color3.fromRGB(255, 255, 255)
+DragBar.TextScaled = true
+DragBar.ZIndex = 20
+DragBar.Active = true
+
+TextLabel.Parent = Frame
+TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.BackgroundTransparency = 1.000
+TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.Position = UDim2.new(-0.0318471342, 0, 0, 0)
+TextLabel.Size = UDim2.new(0, 314, 0, 30)
+TextLabel.Font = Enum.Font.Unknown
+TextLabel.Text = "n0lvva f3x"
+TextLabel.TextColor3 = Color3.fromRGB(255, 200, 60)
+TextLabel.TextScaled = true
+TextLabel.TextSize = 14.000
+TextLabel.TextWrapped = true
+TextLabel.ZIndex = 2
+TextLabel.Active = false
+
+TextLabel_2.Parent = Frame
+TextLabel_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_2.BackgroundTransparency = 1.000
+TextLabel_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_2.BorderSizePixel = 0
+TextLabel_2.Position = UDim2.new(0.210191086, 0, 0.080, 0)
+TextLabel_2.Size = UDim2.new(0, 177, 0, 15)
+TextLabel_2.Font = Enum.Font.Unknown
+TextLabel_2.Text = "By: @n0lvva"
+TextLabel_2.TextColor3 = Color3.fromRGB(255, 200, 60)
+TextLabel_2.TextScaled = true
+TextLabel_2.TextSize = 14.000
+TextLabel_2.TextWrapped = true
+TextLabel_2.ZIndex = 2
+TextLabel_2.Active = false
+
+ScrollingFrame.Parent = Frame
+ScrollingFrame.Active = true
+ScrollingFrame.BackgroundColor3 = Color3.fromRGB(28, 18, 8)
+ScrollingFrame.BackgroundTransparency = 0.35
+ScrollingFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ScrollingFrame.BorderSizePixel = 0
+ScrollingFrame.Position = UDim2.new(0, 0, 0.145, 0)
+ScrollingFrame.Size = UDim2.new(0, 314, 0, 353)
+ScrollingFrame.ZIndex = 2
+ScrollingFrame.CanvasSize = UDim2.new(0, 0, 0, 760)
+ScrollingFrame.ScrollBarThickness = 6
+
+local function styleButton(btn, text)
+	btn.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+	btn.BackgroundTransparency = 0.25
+	btn.BorderColor3 = Color3.fromRGB(255, 170, 0)
+	btn.BorderSizePixel = 5
+	btn.Font = Enum.Font.SourceSansBold
+	btn.Text = text
+	btn.TextColor3 = Color3.fromRGB(255, 255, 255)
+	btn.TextScaled = true
+	btn.TextSize = 14.000
+	btn.TextWrapped = true
+	btn.ZIndex = 3
+end
+
+local COL1, COL2, COL3 = 6, 108, 210
+local W, H = 96, 26
+local ROW = 32
+local y = 8
+
+local function place(btn, col, row, w)
+	btn.Parent = ScrollingFrame
+	btn.Position = UDim2.new(0, col, 0, row)
+	btn.Size = UDim2.new(0, w or W, 0, H)
+end
+
+place(TextButton_5, COL1, y); styleButton(TextButton_5, "Decals 1")
+place(TextButton_6, COL2, y); styleButton(TextButton_6, "Skybox 1")
+place(TextButton_22, COL3, y); styleButton(TextButton_22, "silly 데칼")
+y = y + ROW
+
+place(TextButton_8, COL1, y); styleButton(TextButton_8, "Decals 2")
+place(TextButton_7, COL2, y); styleButton(TextButton_7, "Skybox 2")
+place(TextButton_21, COL3, y); styleButton(TextButton_21, "silly sky")
+y = y + ROW
+
+place(TextButton, COL1, y); styleButton(TextButton, "666")
+place(TextButton_45, COL2, y); styleButton(TextButton_45, "Disco")
+place(TextButton_46, COL3, y); styleButton(TextButton_46, "Disco Fog")
+y = y + ROW
+
+place(TextButton_3, COL1, y); styleButton(TextButton_3, "R6")
+place(TextButton_23, COL2, y); styleButton(TextButton_23, "R15")
+place(TextButton_47, COL3, y); styleButton(TextButton_47, "RE")
+y = y + ROW
+
+place(TextButton_15, COL1, y); styleButton(TextButton_15, "give f3x")
+place(TextButton_2, COL2, y); styleButton(TextButton_2, "Canada")
+place(TextButton_4, COL3, y); styleButton(TextButton_4, "Avatars all")
+y = y + ROW
+
+place(TextButton_9, COL1, y); styleButton(TextButton_9, "Hint")
+place(TextButton_44, COL2, y); styleButton(TextButton_44, "Server Msg")
+place(TextButton_12, COL3, y); styleButton(TextButton_12, "Force all")
+y = y + ROW
+
+place(TextButton_13, COL1, y); styleButton(TextButton_13, "Force others")
+place(TextButton_14, COL2, y); styleButton(TextButton_14, "GlobalFP")
+place(TextButton_19, COL3, y); styleButton(TextButton_19, "Tubers dance")
+y = y + ROW
+
+place(TextButton_18, COL1, y); styleButton(TextButton_18, "Headshake")
+place(TextButton_48, COL2, y); styleButton(TextButton_48, "Chicken Arms")
+place(TextButton_20, COL3, y); styleButton(TextButton_20, "Title me")
+y = y + ROW
+
+place(TextButton_26, COL1, y); styleButton(TextButton_26, "Title me 2")
+place(TextButton_36, COL2, y); styleButton(TextButton_36, "Title All")
+place(TextButton_25, COL3, y); styleButton(TextButton_25, "Place Spam")
+y = y + ROW
+
+place(TextButton_24, COL1, y); styleButton(TextButton_24, "Be Bigger")
+place(TextButton_27, COL2, y); styleButton(TextButton_27, "f3x realm")
+place(TextButton_34, COL3, y); styleButton(TextButton_34, "Color Spam")
+y = y + ROW
+
+place(TextButton_37, COL1, y); styleButton(TextButton_37, "Scaffolding")
+place(TextButton_39, COL2, y); styleButton(TextButton_39, "John Doe")
+place(TextButton_40, COL3, y); styleButton(TextButton_40, "Unanchor")
+y = y + ROW
+
+place(TextButton_41, COL1, y); styleButton(TextButton_41, "Baseplate")
+place(TextButton_42, COL2, y); styleButton(TextButton_42, "Tilt 45°")
+place(TextButton_43, COL3, y); styleButton(TextButton_43, "Kill All")
+y = y + ROW
+
+place(TextButton_49, COL1, y); styleButton(TextButton_49, "TP All")
+y = y + ROW
+
+TextLabel_4.Parent = ScrollingFrame
+TextLabel_4.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_4.BackgroundTransparency = 1.000
+TextLabel_4.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_4.BorderSizePixel = 0
+TextLabel_4.Position = UDim2.new(0, 6, 0, y)
+TextLabel_4.Size = UDim2.new(0, 300, 0, 24)
+TextLabel_4.Font = Enum.Font.Unknown
+TextLabel_4.Text = "Song"
+TextLabel_4.TextColor3 = Color3.fromRGB(255, 200, 60)
+TextLabel_4.TextScaled = true
+TextLabel_4.TextSize = 14.000
+TextLabel_4.ZIndex = 3
+y = y + 28
+
+place(TextButton_10, COL1, y); styleButton(TextButton_10, "Monster mash")
+place(TextButton_16, COL2, y); styleButton(TextButton_16, "Theme")
+place(TextButton_11, COL3, y); styleButton(TextButton_11, "Stop music")
+y = y + ROW
+
+place(TextButton_17, COL1, y); styleButton(TextButton_17, "Ahhh")
+place(TextButton_28, COL2, y); styleButton(TextButton_28, "Jumpstyle 1")
+place(TextButton_29, COL3, y); styleButton(TextButton_29, "Jumpstyle 2")
+y = y + ROW
+
+place(TextButton_33, COL1, y); styleButton(TextButton_33, "Won's Stop Us")
+y = y + ROW
+
+place(TextButton_30, COL1, y); styleButton(TextButton_30, "Night")
+place(TextButton_31, COL2, y); styleButton(TextButton_31, "Morning")
+place(TextButton_32, COL3, y); styleButton(TextButton_32, "Sunset")
+y = y + ROW
+
+TextLabel_3.Parent = ScrollingFrame
+TextLabel_3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_3.BackgroundTransparency = 1.000
+TextLabel_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_3.BorderSizePixel = 0
+TextLabel_3.Position = UDim2.new(0, 6, 0, y + 4)
+TextLabel_3.Size = UDim2.new(0, 300, 0, 24)
+TextLabel_3.Font = Enum.Font.Unknown
+TextLabel_3.Text = "make by n0lvva f3x"
+TextLabel_3.TextColor3 = Color3.fromRGB(255, 200, 60)
+TextLabel_3.TextScaled = true
+TextLabel_3.TextSize = 14.000
+TextLabel_3.ZIndex = 3
+
+ScrollingFrame.CanvasSize = UDim2.new(0, 0, 0, y + 40)
+
+ResizeButton.Name = "ResizeButton"
+ResizeButton.Parent = Frame
+ResizeButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+ResizeButton.BackgroundTransparency = 0.25
+ResizeButton.BorderColor3 = Color3.fromRGB(255, 170, 0)
+ResizeButton.BorderSizePixel = 3
+ResizeButton.Position = UDim2.new(1, -22, 1, -22)
+ResizeButton.Size = UDim2.new(0, 18, 0, 18)
+ResizeButton.Font = Enum.Font.SourceSansBold
+ResizeButton.Text = "◢"
+ResizeButton.TextColor3 = Color3.fromRGB(255, 200, 60)
+ResizeButton.TextScaled = true
+ResizeButton.TextSize = 14.000
+ResizeButton.ZIndex = 10
+
+TextLabel_5.Parent = Frame
+TextLabel_5.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_5.BackgroundTransparency = 1.000
+TextLabel_5.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_5.BorderSizePixel = 0
+TextLabel_5.Position = UDim2.new(0.326513588, 0, 0.110, 0)
+TextLabel_5.Size = UDim2.new(0, 106, 0, 15)
+TextLabel_5.Font = Enum.Font.SourceSansBold
+TextLabel_5.Text = "hehe"
+TextLabel_5.TextColor3 = Color3.fromRGB(255, 200, 60)
+TextLabel_5.TextScaled = true
+TextLabel_5.TextSize = 14.000
+TextLabel_5.TextWrapped = true
+TextLabel_5.ZIndex = 2
+TextLabel_5.Active = false
+
+TextLabel_6.Parent = Frame
+TextLabel_6.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_6.BackgroundTransparency = 1.000
+TextLabel_6.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_6.BorderSizePixel = 0
+TextLabel_6.Position = UDim2.new(0.850318491, 0, 0, 0)
+TextLabel_6.Size = UDim2.new(0, 47, 0, 30)
+TextLabel_6.Font = Enum.Font.Unknown
+TextLabel_6.Text = "V1"
+TextLabel_6.TextColor3 = Color3.fromRGB(255, 200, 60)
+TextLabel_6.TextScaled = true
+TextLabel_6.TextSize = 14.000
+TextLabel_6.TextWrapped = true
+TextLabel_6.ZIndex = 2
+TextLabel_6.Active = false
+
+local function EIGT_fake_script()
+	local script = Instance.new('LocalScript', DragBar)
+	local UserInputService = game:GetService("UserInputService")
+	local gui = script.Parent.Parent
+	local bar = script.Parent
+	local dragging = false
+	local dragStart, startPos
+	local touchId = nil
+	local function update(input)
+		local delta = input.Position - dragStart
+		gui.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+	end
+	bar.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then
+			dragging = true; dragStart = input.Position; startPos = gui.Position
+		elseif input.UserInputType == Enum.UserInputType.Touch then
+			dragging = true; touchId = input; dragStart = input.Position; startPos = gui.Position
+		end
+	end)
+	UserInputService.InputChanged:Connect(function(input)
+		if not dragging then return end
+		if input.UserInputType == Enum.UserInputType.MouseMovement then update(input)
+		elseif input.UserInputType == Enum.UserInputType.Touch and input == touchId then update(input) end
+	end)
+	UserInputService.InputEnded:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then dragging = false
+		elseif input.UserInputType == Enum.UserInputType.Touch and input == touchId then dragging = false; touchId = nil end
+	end)
+end
+coroutine.wrap(EIGT_fake_script)()
+
+local function Resize_fake_script()
+	local script = Instance.new('LocalScript', ResizeButton)
+	local UserInputService = game:GetService("UserInputService")
+	local gui = script.Parent.Parent
+	local btn = script.Parent
+	local resizing = false
+	local startSize, startPos
+	local touchId = nil
+	btn.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then
+			resizing = true; startSize = gui.Size; startPos = input.Position
+		elseif input.UserInputType == Enum.UserInputType.Touch then
+			resizing = true; touchId = input; startSize = gui.Size; startPos = input.Position
+		end
+	end)
+	UserInputService.InputChanged:Connect(function(input)
+		if not resizing then return end
+		local delta
+		if input.UserInputType == Enum.UserInputType.MouseMovement then delta = input.Position - startPos
+		elseif input.UserInputType == Enum.UserInputType.Touch and input == touchId then delta = input.Position - startPos
+		else return end
+		local newW = math.max(240, startSize.X.Offset + delta.X)
+		local newH = math.max(200, startSize.Y.Offset + delta.Y)
+		gui.Size = UDim2.new(0, newW, 0, newH)
+		local sf = gui:FindFirstChild("ScrollingFrame")
+		if sf then sf.Size = UDim2.new(0, newW, 0, newH - 67) end
+	end)
+	UserInputService.InputEnded:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then resizing = false
+		elseif input.UserInputType == Enum.UserInputType.Touch and input == touchId then resizing = false; touchId = nil end
+	end)
+end
+coroutine.wrap(Resize_fake_script)()
+
+local function LLWQM_fake_script()
+	local script = Instance.new('LocalScript', TextButton)
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local backpack = player.Backpack
+		local function getf3x()
+			for _, v in ipairs(backpack:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			for _, v in ipairs(char:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			return nil
+		end
+		local f3x = getf3x()
+		if not f3x then warn("you dont have f3x skid") return end
+		local se = f3x.SyncAPI.ServerEndpoint
+		local function color(part, c) se:InvokeServer("SyncColor", {{Part = part, Color = c, UnionColoring = false}}) end
+		local function createdecal(part, side) se:InvokeServer("CreateTextures", {{Part = part, Face = side, TextureType = "Decal"}}) end
+		local function setdecal(part, asset, side) se:InvokeServer("SyncTexture", {{Part = part, Face = side, TextureType = "Decal", Texture = "rbxassetid://"..asset}}) end
+		local function addfire(part) se:InvokeServer("CreateDecorations", {{Part = part, DecorationType = "Fire"}}) end
+		local function syncfire(part) se:InvokeServer("SyncDecorate", {{Part = part, DecorationType = "Fire", Size = 30, Heat = 35}}) end
+		local function addlight(part) se:InvokeServer("CreateLights", {{Part = part, LightType = "PointLight"}}) end
+		local function synclight(part, b) se:InvokeServer("SyncLighting", {{Part = part, LightType = "PointLight", Brightness = b, Color = Color3.new(1,0,0)}}) end
+
+		local function decalspam()
+			local decalid = "8694485972"
+			for _, v in ipairs(workspace:GetDescendants()) do
+				if v.Name == "Sky" then
+				elseif v:IsA("BasePart") or v:IsA("UnionOperation") then
+					spawn(function()
+						for _, side in ipairs({Enum.NormalId.Front,Enum.NormalId.Back,Enum.NormalId.Left,Enum.NormalId.Right,Enum.NormalId.Bottom,Enum.NormalId.Top}) do
+							createdecal(v, side); setdecal(v, decalid, side)
+						end
+					end)
+				end
+			end
+		end
+		local function lightall()
+			for _, v in ipairs(workspace:GetDescendants()) do
+				if v:IsA("BasePart") or v:IsA("UnionOperation") then spawn(function() addlight(v); synclight(v, 15) end) end
+			end
+		end
+		local function colorall()
+			for _, v in ipairs(workspace:GetDescendants()) do
+				if v:IsA("BasePart") or v:IsA("UnionOperation") then spawn(function() color(v, Color3.new(0.0666667,0.0666667,0.0666667)) end) end
+			end
+		end
+		local function fireall()
+			for _, v in ipairs(workspace:GetDescendants()) do
+				if v:IsA("BasePart") or v:IsA("UnionOperation") then spawn(function() addfire(v); syncfire(v) end) end
+			end
+		end
+		local function sky()
+			local hrp = char:FindFirstChild("HumanoidRootPart")
+			if not hrp then return end
+			local e = hrp.CFrame.x
+			local f = hrp.CFrame.y
+			local g = hrp.CFrame.z
+			local cf = CFrame.new(math.floor(e), math.floor(f), math.floor(g)) + Vector3.new(0, -5, 0)
+			local sky = se:InvokeServer("CreatePart", "Normal", cf, workspace)
+			if not sky then return end
+			se:InvokeServer("SetName", {sky}, "Sky")
+			se:InvokeServer("CreateMeshes", {{Part = sky}})
+			se:InvokeServer("SyncMesh", {{Part = sky, MeshId = "rbxassetid://111891702759441"}})
+			se:InvokeServer("SyncMesh", {{Part = sky, TextureId = "rbxassetid://8694485972"}})
+			se:InvokeServer("SyncMesh", {{Part = sky, Scale = Vector3.new(7000,7000,7000)}})
+			se:InvokeServer("SetLocked", {sky}, true)
+			se:InvokeServer("SyncCollision", {{Part = sky, CanCollide = false}})
+		end
+		fireall(); decalspam(); colorall(); lightall(); sky()
+	end)
+end
+coroutine.wrap(LLWQM_fake_script)()
+
+local function Disco_fake_script()
+	local script = Instance.new('LocalScript', TextButton_45)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";disco")
+	end)
+end
+coroutine.wrap(Disco_fake_script)()
+
+local function DiscoFog_fake_script()
+	local script = Instance.new('LocalScript', TextButton_46)
+	script.Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";fog 10000")
+		task.wait(0.1)
+		RC:InvokeServer(";disco")
+	end)
+end
+coroutine.wrap(DiscoFog_fake_script)()
+
+local function FAAI_fake_script()
+	local script = Instance.new('LocalScript', TextButton_2)
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local tool
+		for i,v in player:GetDescendants() do if v.Name == "SyncAPI" then tool = v.Parent end end
+		for i,v in game.ReplicatedStorage:GetDescendants() do if v.Name == "SyncAPI" then tool = v.Parent end end
+		local remote = tool.SyncAPI.ServerEndpoint
+		local function _(args) remote:InvokeServer(unpack(args)) end
+		local function SetLocked(part,boolean) _({"SetLocked",{part},boolean}) end
+		local function SpawnDecal(part,side) _({"CreateTextures",{{Part = part, Face = side, TextureType = "Decal"}}}) end
+		local function AddDecal(part,asset,side) _({"SyncTexture",{{Part = part, Face = side, TextureType = "Decal", Texture = "rbxassetid://"..asset}}}) end
+		local function spam(id)
+			for i,v in game.workspace:GetDescendants() do
+				if v:IsA("BasePart") then
+					spawn(function()
+						SetLocked(v,false)
+						for _, side in ipairs({Enum.NormalId.Front,Enum.NormalId.Back,Enum.NormalId.Right,Enum.NormalId.Left,Enum.NormalId.Bottom,Enum.NormalId.Top}) do
+							SpawnDecal(v,side); AddDecal(v,id,side)
+						end
+					end)
+				end
+			end
+		end
+		spam("134852122786955")
+	end)
+end
+coroutine.wrap(FAAI_fake_script)()
+
+local function ULAHAP_fake_script()
+	local script = Instance.new('LocalScript', TextButton_3)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";r6 me")
+	end)
+end
+coroutine.wrap(ULAHAP_fake_script)()
+
+local function RJJS_fake_script()
+	local script = Instance.new('LocalScript', TextButton_4)
+	script.Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		local TARGET_ID = 10489148982
+		RC:InvokeServer(";char all " .. tostring(TARGET_ID))
+		for _, plr in ipairs(game.Players:GetPlayers()) do
+			RC:InvokeServer(";avatar " .. plr.Name .. " " .. tostring(TARGET_ID))
+			task.wait(0.05)
+		end
+	end)
+end
+coroutine.wrap(RJJS_fake_script)()
+
+local function NACQK_fake_script()
+	local script = Instance.new('LocalScript', TextButton_5)
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local tool
+		for i,v in player:GetDescendants() do if v.Name == "SyncAPI" then tool = v.Parent end end
+		for i,v in game.ReplicatedStorage:GetDescendants() do if v.Name == "SyncAPI" then tool = v.Parent end end
+		local remote = tool.SyncAPI.ServerEndpoint
+		local function _(args) remote:InvokeServer(unpack(args)) end
+		local function SetLocked(part,boolean) _({"SetLocked",{part},boolean}) end
+		local function SpawnDecal(part,side) _({"CreateTextures",{{Part = part, Face = side, TextureType = "Decal"}}}) end
+		local function AddDecal(part,asset,side) _({"SyncTexture",{{Part = part, Face = side, TextureType = "Decal", Texture = "rbxassetid://"..asset}}}) end
+		local function spam(id)
+			for i,v in game.workspace:GetDescendants() do
+				if v:IsA("BasePart") then
+					spawn(function()
+						SetLocked(v,false)
+						for _, side in ipairs({Enum.NormalId.Front,Enum.NormalId.Back,Enum.NormalId.Right,Enum.NormalId.Left,Enum.NormalId.Bottom,Enum.NormalId.Top}) do
+							SpawnDecal(v,side); AddDecal(v,id,side)
+						end
+					end)
+				end
+			end
+		end
+		spam("134852122786955")
+	end)
+end
+coroutine.wrap(NACQK_fake_script)()
+
+local function makeSky(btn, id)
+	local script = Instance.new('LocalScript', btn)
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local tool
+		for i,v in player:GetDescendants() do if v.Name == "SyncAPI" then tool = v.Parent end end
+		for i,v in game.ReplicatedStorage:GetDescendants() do if v.Name == "SyncAPI" then tool = v.Parent end end
+		local remote = tool.SyncAPI.ServerEndpoint
+		local function _(args) remote:InvokeServer(unpack(args)) end
+		local function SetLocked(part, boolean) _({"SetLocked", {part}, boolean}) end
+		local function SetCollision(part, boolean) _({"SyncCollision", {{Part = part, CanCollide = boolean}}}) end
+		local function AddMesh(part) _({"CreateMeshes", {{Part = part}}}) end
+		local function SetMesh(part, meshid) _({"SyncMesh", {{Part = part, MeshId = "rbxassetid://"..meshid}}}) end
+		local function SetTexture(part, texid) _({"SyncMesh", {{Part = part, TextureId = "rbxassetid://"..texid}}}) end
+		local function SetName(part, stringg) _({"SetName", {part}, stringg}) end
+		local function MeshResize(part, size) _({"SyncMesh", {{Part = part, Scale = size}}}) end
+		local function DestroyPart(part) _({"Remove", {part}}) end
+
+		local skyInstance = workspace.Terrain:FindFirstChild("Sky") or workspace:FindFirstChild("Sky")
+		if skyInstance then spawn(function() DestroyPart(skyInstance) end) end
+
+		local hrp = char:FindFirstChild("HumanoidRootPart") or char:FindFirstChild("Torso") or char:FindFirstChild("UpperTorso")
+		if not hrp then return end
+		local e = hrp.CFrame.x
+		local f = hrp.CFrame.y
+		local g = hrp.CFrame.z
+		local cf = CFrame.new(math.floor(e), math.floor(f), math.floor(g)) + Vector3.new(0, -5, 0)
+
+		local sky = remote:InvokeServer("CreatePart", "Normal", cf, workspace)
+		if not sky then warn("sky create failed") return end
+		SetName(sky, "Sky")
+		AddMesh(sky)
+		SetMesh(sky, "111891702759441")
+		SetTexture(sky, id)
+		MeshResize(sky, Vector3.new(7000, 7000, 7000))
+		SetLocked(sky, true)
+		SetCollision(sky, false)
+	end)
+end
+
+makeSky(TextButton_6, "106108959080308")
+makeSky(TextButton_7, "127846279721670")
+makeSky(TextButton_21, "16978643771")
+
+local function MUIQZJ_fake_script()
+	local script = Instance.new('LocalScript', TextButton_8)
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local tool
+		for i,v in player:GetDescendants() do if v.Name == "SyncAPI" then tool = v.Parent end end
+		for i,v in game.ReplicatedStorage:GetDescendants() do if v.Name == "SyncAPI" then tool = v.Parent end end
+		local remote = tool.SyncAPI.ServerEndpoint
+		local function _(args) remote:InvokeServer(unpack(args)) end
+		local function SetLocked(part,boolean) _({"SetLocked",{part},boolean}) end
+		local function SpawnDecal(part,side) _({"CreateTextures",{{Part = part, Face = side, TextureType = "Decal"}}}) end
+		local function AddDecal(part,asset,side) _({"SyncTexture",{{Part = part, Face = side, TextureType = "Decal", Texture = "rbxassetid://"..asset}}}) end
+		local function spam(id)
+			for i,v in game.workspace:GetDescendants() do
+				if v:IsA("BasePart") then
+					spawn(function()
+						SetLocked(v,false)
+						for _, side in ipairs({Enum.NormalId.Front,Enum.NormalId.Back,Enum.NormalId.Right,Enum.NormalId.Left,Enum.NormalId.Bottom,Enum.NormalId.Top}) do
+							SpawnDecal(v,side); AddDecal(v,id,side)
+						end
+					end)
+				end
+			end
+		end
+		spam("95383061635956")
+	end)
+end
+coroutine.wrap(MUIQZJ_fake_script)()
+
+local function GAKC_fake_script()
+	local script = Instance.new('LocalScript', TextButton_9)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";serverhint n0lvva is god")
+	end)
+end
+coroutine.wrap(GAKC_fake_script)()
+
+local function ServerMsg_fake_script()
+	local script = Instance.new('LocalScript', TextButton_44)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";sm n0lvva on top")
+	end)
+end
+coroutine.wrap(ServerMsg_fake_script)()
+
+local function BVGNVC_fake_script()
+	local script = Instance.new('LocalScript', TextButton_10)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";music 35930009 ;volume inf")
+	end)
+end
+coroutine.wrap(BVGNVC_fake_script)()
+
+local function EYLZZ_fake_script()
+	local script = Instance.new('LocalScript', TextButton_11)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";unmusic")
+	end)
+end
+coroutine.wrap(EYLZZ_fake_script)()
+
+local function EKDPE_fake_script()
+	local script = Instance.new('LocalScript', TextButton_12)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";forceplace all 119775739652130 ")
+	end)
+end
+coroutine.wrap(EKDPE_fake_script)()
+
+local function OTKQFOM_fake_script()
+	local script = Instance.new('LocalScript', TextButton_13)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";forceplace others 119775739652130 ")
+	end)
+end
+coroutine.wrap(OTKQFOM_fake_script)()
+
+local function BXRJXSG_fake_script()
+	local script = Instance.new('LocalScript', TextButton_14)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";GlobalForcePlace 119775739652130")
+	end)
+end
+coroutine.wrap(BXRJXSG_fake_script)()
+
+local function NVNBDLG_fake_script()
+	local script = Instance.new('LocalScript', TextButton_15)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";btools")
+	end)
+end
+coroutine.wrap(NVNBDLG_fake_script)()
+
+local function TNQD_fake_script()
+	local script = Instance.new('LocalScript', TextButton_16)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";music 124474733922689 ;pitch 0.105 ;volume inf")
+	end)
+end
+coroutine.wrap(TNQD_fake_script)()
+
+local function ALFMCT_fake_script()
+	local script = Instance.new('LocalScript', TextButton_17)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";music 138425279367870 ;pitch 0.24 ;volume inf")
+	end)
+end
+coroutine.wrap(ALFMCT_fake_script)()
+
+local function ITJWFY_fake_script()
+	local script = Instance.new('LocalScript', TextButton_18)
+	script.Parent.MouseButton1Click:Connect(function()
+		local Players = game:GetService("Players")
+		local RunService = game:GetService("RunService")
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local me = Players.LocalPlayer
+		local char = me.Character or me.CharacterAdded:Wait()
+		local myTool
+		for _, thing in ipairs(me:GetDescendants()) do if thing.Name == "SyncAPI" then myTool = thing.Parent; break end end
+		if not myTool then for _, thing in ipairs(ReplicatedStorage:GetDescendants()) do if thing.Name == "SyncAPI" then myTool = thing.Parent; break end end end
+		if not myTool then print("Bro you dont even got the tool") return end
+		local server = myTool:WaitForChild("SyncAPI"):WaitForChild("ServerEndpoint")
+		local head = char:WaitForChild("Head")
+		local headMesh = head:FindFirstChildWhichIsA("SpecialMesh")
+		if not headMesh then print("yo your head got no mesh lol") return end
+		local myHats = {}
+		for _, thing in ipairs(char:GetChildren()) do
+			if thing:IsA("Accessory") and thing:FindFirstChild("Handle") then
+				local mesh = thing.Handle:FindFirstChildWhichIsA("SpecialMesh")
+				if mesh then table.insert(myHats, {part = thing.Handle, mesh = mesh.MeshId}) end
+			end
+		end
+		local time, off, target, smooth = 0, 0, 0, 8
+		local acc, rate = 0, 1/60
+		RunService.RenderStepped:Connect(function(dt)
+			time = time + dt * 6
+			target = math.sin(time) * 0.7
+			off = off + (target - off) * dt * smooth
+			acc = acc + dt
+			if acc >= rate then
+				acc = 0
+				local stuff = {{Part = head, MeshId = headMesh.MeshId, Offset = Vector3.new(off,0,0)}}
+				for _, hat in ipairs(myHats) do
+					table.insert(stuff, {Part = hat.part, MeshId = hat.mesh, Offset = Vector3.new(off,0,0)})
+				end
+				server:InvokeServer("SyncMesh", stuff)
+			end
+		end)
+	end)
+end
+coroutine.wrap(ITJWFY_fake_script)()
+
+local function ChickenArms_fake_script()
+	local script = Instance.new('LocalScript', TextButton_48)
+	script.Parent.MouseButton1Click:Connect(function()
+		local RunService = game:GetService("RunService")
+		local Players = game:GetService("Players")
+
+		local lp = Players.LocalPlayer
+		local char = lp.Character or lp.CharacterAdded:Wait()
+		local hum = char:WaitForChild("Humanoid")
+		local torso = char:WaitForChild("Torso")
+
+		local tool = char:FindFirstChildOfClass("Tool")
+		if not tool then
+			for _, v in lp.Backpack:GetChildren() do
+				if v:IsA("Tool") then
+					tool = v
+					break
+				end
+			end
+		end
+
+		if tool then
+			hum:EquipTool(tool)
+			task.delay(0.01, function()
+				hum:UnequipTools()
+			end)
+		end
+
+		local server = tool and tool:FindFirstChild("SyncAPI") and tool.SyncAPI:FindFirstChild("ServerEndpoint")
+
+		local larm = char:WaitForChild("Left Arm")
+		local rarm = char:WaitForChild("Right Arm")
+
+		local idleAngles = Vector3.new(0,0,math.rad(-90))
+		local flapAmplitude = Vector3.new(0, 0, math.rad(40))
+		local flapSpeed = 14
+
+		local targetL, targetR = larm.CFrame, rarm.CFrame
+
+		RunService.RenderStepped:Connect(function(delta)
+			if not larm or not rarm then return end
+			local time = tick()
+			local flapX = math.sin(time * flapSpeed) * flapAmplitude.X
+			local flapY = math.sin(time * flapSpeed * 0.8) * flapAmplitude.Y
+			local flapZ = math.sin(time * flapSpeed * 0.6) * flapAmplitude.Z
+
+			if hum.MoveDirection.Magnitude == 0 then
+				targetL = torso.CFrame * CFrame.new(-1.9,0.5,0) * CFrame.Angles(idleAngles.X, idleAngles.Y, idleAngles.Z)
+				targetR = torso.CFrame * CFrame.new(1.9,0.5,0) * CFrame.Angles(-idleAngles.X, -idleAngles.Y, -idleAngles.Z)
+			else
+				targetL = torso.CFrame * CFrame.new(-1.9,0.5,0) * CFrame.Angles(flapX, flapY, idleAngles.Z + flapZ)
+				targetR = torso.CFrame * CFrame.new(1.9,0.5,0) * CFrame.Angles(-flapX, -flapY, -idleAngles.Z - flapZ)
+			end
+
+			larm.CFrame = targetL
+			rarm.CFrame = targetR
+		end)
+
+		if server then
+			spawn(function()
+				while true do
+					if larm and rarm then
+						server:InvokeServer("SyncMove", {{Part = larm, CFrame = larm.CFrame}})
+						server:InvokeServer("SyncMove", {{Part = rarm, CFrame = rarm.CFrame}})
+					end
+					task.wait()
+				end
+			end)
+		end
+	end)
+end
+coroutine.wrap(ChickenArms_fake_script)()
+
+local function DDYGJI_fake_script()
+	local script = Instance.new('LocalScript', TextButton_19)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";emote me 134442882516163")
+	end)
+end
+coroutine.wrap(DDYGJI_fake_script)()
+
+local function LQYUO_fake_script()
+	local script = Instance.new('LocalScript', TextButton_20)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";titleg me n0lvva")
+	end)
+end
+coroutine.wrap(LQYUO_fake_script)()
+
+local function WDKWJYN_fake_script()
+	local script = Instance.new('LocalScript', TextButton_22)
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local tool
+		for i,v in player:GetDescendants() do if v.Name == "SyncAPI" then tool = v.Parent end end
+		for i,v in game.ReplicatedStorage:GetDescendants() do if v.Name == "SyncAPI" then tool = v.Parent end end
+		local remote = tool.SyncAPI.ServerEndpoint
+		local function _(args) remote:InvokeServer(unpack(args)) end
+		local function SetLocked(part,boolean) _({"SetLocked",{part},boolean}) end
+		local function SpawnDecal(part,side) _({"CreateTextures",{{Part = part, Face = side, TextureType = "Decal"}}}) end
+		local function AddDecal(part,asset,side) _({"SyncTexture",{{Part = part, Face = side, TextureType = "Decal", Texture = "rbxassetid://"..asset}}}) end
+		local function spam(id)
+			for i,v in game.workspace:GetDescendants() do
+				if v:IsA("BasePart") then
+					spawn(function()
+						SetLocked(v,false)
+						for _, side in ipairs({Enum.NormalId.Front,Enum.NormalId.Back,Enum.NormalId.Right,Enum.NormalId.Left,Enum.NormalId.Bottom,Enum.NormalId.Top}) do
+							SpawnDecal(v,side); AddDecal(v,id,side)
+						end
+					end)
+				end
+			end
+		end
+		spam("12295627014")
+	end)
+end
+coroutine.wrap(WDKWJYN_fake_script)()
+
+local function AMPIDOI_fake_script()
+	local script = Instance.new('LocalScript', TextButton_23)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";r15 me")
+	end)
+end
+coroutine.wrap(AMPIDOI_fake_script)()
+
+local function RE_fake_script()
+	local script = Instance.new('LocalScript', TextButton_47)
+	script.Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";re")
+	end)
+end
+coroutine.wrap(RE_fake_script)()
+
+local function SBIB_fake_script()
+	local script = Instance.new('LocalScript', TextButton_24)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";size me 3")
+	end)
+end
+coroutine.wrap(SBIB_fake_script)()
+
+local function QWRWLTT_fake_script()
+	local script = Instance.new('LocalScript', TextButton_25)
+	script.Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		local smTimer = 0
+		while true do
+			RC:InvokeServer(";place all 119775739652130")
+			smTimer += 1
+			if smTimer >= 15 then
+				RC:InvokeServer(";sm make sure to join the updated version of the game!")
+				smTimer = 0
+			end
+			task.wait(1)
+		end
+	end)
+end
+coroutine.wrap(QWRWLTT_fake_script)()
+
+local function KMWXCL_fake_script()
+	local script = Instance.new('LocalScript', TextButton_26)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";titleg me n0lvva")
+	end)
+end
+coroutine.wrap(KMWXCL_fake_script)()
+
+local function GBBCJQ_fake_script()
+	local script = Instance.new('LocalScript', TextButton_27)
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RC = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";btools me")
+		RC:InvokeServer(";fogcolor black")
+		wait(0.4)
+		RC:InvokeServer(";punish all")
+		wait(0.1)
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local backpack = player.Backpack
+		local function getf3x()
+			for _, v in ipairs(backpack:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			for _, v in ipairs(char:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			return nil
+		end
+		local f3x = getf3x()
+		if not f3x then warn("no fex") return end
+		local se = f3x.SyncAPI.ServerEndpoint
+		local function delete(part) se:InvokeServer("Remove", {part}) end
+		local function deleteall()
+			for _, v in ipairs(workspace:GetDescendants()) do
+				if v:IsA("BasePart") or v:IsA("UnionOperation") then spawn(function() delete(v) end) end
+			end
+		end
+		deleteall()
+		RC:InvokeServer(";fogcolor black ;time")
+		f3x = getf3x()
+		if not f3x then warn("you dont have f3x skid") return end
+		se = f3x.SyncAPI.ServerEndpoint
+		local function resize(part,size,cf) se:InvokeServer("SyncResize", {{Part = part, CFrame = cf, Size = size}}) end
+		local function syncmaterial(part,mate) se:InvokeServer("SyncMaterial", {{Part = part, Material = mate}}) end
+		local function transparency(part,trans) se:InvokeServer("SyncMaterial", {{Part = part, Transparency = trans}}) end
+		local function color(part, c) se:InvokeServer("SyncColor", {{Part = part, Color = c, UnionColoring = false}}) end
+		local function syncmeshid(part, id) se:InvokeServer("SyncMesh", {{Part = part, MeshId = "rbxassetid://"..id}}) end
+		local function makemesh(part) se:InvokeServer("CreateMeshes", {{Part = part}}) end
+		local function syncmeshsize(part, v) se:InvokeServer("SyncMesh", {{Part = part, Scale = v}}) end
+		local function syncmeshtexture(part, id) se:InvokeServer("SyncMesh", {{Part = part, TextureId = "rbxassetid://"..id}}) end
+		local function name(part, s) se:InvokeServer("SetName", {part}, s) end
+		local function lock(part, b) se:InvokeServer("SetLocked", {part}, b) end
+		local function setcollision(part, b) se:InvokeServer("SyncCollision", {{Part = part, CanCollide = b}}) end
+		local function setanchor(part, b) se:InvokeServer("SyncAnchor", {{Part = part, Anchored = b}}) end
+		local function createdecal(part, side) se:InvokeServer("CreateTextures", {{Part = part, Face = side, TextureType = "Decal"}}) end
+		local function setdecal(part, asset, side) se:InvokeServer("SyncTexture", {{Part = part, Face = side, TextureType = "Decal", Texture = "rbxassetid://"..asset}}) end
+
+		local function makerealmbase()
+			local position = CFrame.new(0, 5, 0)
+			local base = se:InvokeServer("CreatePart", "Normal", position, workspace)
+			resize(base, Vector3.new(512, 16, 512), position)
+			syncmaterial(base, Enum.Material.Concrete)
+			color(base, Color3.new(0.513725, 0.513725, 0.513725))
+			name(base, "loltroll")
+			lock(base, true)
+			local spawnpos = CFrame.new(34.5, 8.1, -26)
+			local spawna = se:InvokeServer("CreatePart", "Spawn", spawnpos, workspace)
+			resize(spawna, Vector3.new(20, 10, 20), spawnpos)
+			name(spawna, "SpawnLocation")
+			lock(spawna, true)
+			createdecal(spawna, Enum.NormalId.Top)
+			setdecal(spawna, "95383061635956", Enum.NormalId.Top)
+			transparency(spawna, 1)
+			local pos = CFrame.new(74.143, 24, -25.232)
+			local rules = se:InvokeServer("CreatePart", "Normal", pos, workspace)
+			transparency(rules, 0)
+			setcollision(rules, false)
+			createdecal(rules, Enum.NormalId.Left)
+			setdecal(rules, "95383061635956", Enum.NormalId.Left)
+			color(rules, Color3.new(1, 1, 1))
+			resize(rules, Vector3.new(4, 23, 37), pos)
+			pos = CFrame.new(1.143, 24, -25.232)
+			local bad = se:InvokeServer("CreatePart", "Normal", pos, workspace)
+			transparency(bad, 1)
+			setcollision(bad, false)
+			createdecal(bad, Enum.NormalId.Right)
+			setdecal(bad, "95383061635956", Enum.NormalId.Right)
+			resize(bad, Vector3.new(4, 23, 37), pos)
+		end
+
+		local function sky()
+			local position = CFrame.new(0, 5, 0)
+			local sky = se:InvokeServer("CreatePart", "Normal", position, workspace)
+			makemesh(sky)
+			syncmeshid(sky, "106108959080308")
+			syncmeshtexture(sky, "96622965544848")
+			syncmeshsize(sky, Vector3.new(99999, 99999, 99999))
+			lock(sky, true)
+			name(sky, "XDDDD")
+			setcollision(sky, false)
+		end
+
+		local function realm()
+			sky()
+			makerealmbase()
+		end
+		realm()
+		RC:InvokeServer(";r6 all")
+		task.wait(0.5)
+		RC:InvokeServer(";kill all")
+		for _, plr in ipairs(game.Players:GetPlayers()) do
+			if plr.Character then
+				local head = plr.Character:FindFirstChild("Head")
+				if head then spawn(function() se:InvokeServer("Remove", {head}) end) end
+			end
+		end
+		wait(5)
+		RC:InvokeServer(";music 124474733922689 ;pitch 0.105 ;volume inf  ;savemap ")
+	end)
+end
+coroutine.wrap(GBBCJQ_fake_script)()
+
+local function Jump1_fake_script()
+	local script = Instance.new('LocalScript', TextButton_28)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(Jump1_fake_script)()
+
+local function Jump2_fake_script()
+	local script = Instance.new('LocalScript', TextButton_29)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";music 76578817848504 ;volume inf")
+	end)
+end
+coroutine.wrap(Jump2_fake_script)()
+
+local function Night_fake_script()
+	local script = Instance.new('LocalScript', TextButton_30)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";time 0")
+	end)
+end
+coroutine.wrap(Night_fake_script)()
+
+local function Morning_fake_script()
+	local script = Instance.new('LocalScript', TextButton_31)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";time 6")
+	end)
+end
+coroutine.wrap(Morning_fake_script)()
+
+local function Sunset_fake_script()
+	local script = Instance.new('LocalScript', TextButton_32)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";time 18")
+	end)
+end
+coroutine.wrap(Sunset_fake_script)()
+
+local function Won_fake_script()
+	local script = Instance.new('LocalScript', TextButton_33)
+	script.Parent.MouseButton1Click:Connect(function()
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";music 1847661821 ;volume inf")
+	end)
+end
+coroutine.wrap(Won_fake_script)()
+
+local function ColorSpam_fake_script()
+	local script = Instance.new('LocalScript', TextButton_34)
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local backpack = player.Backpack
+		local function getf3x()
+			for _, v in ipairs(backpack:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			for _, v in ipairs(char:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			return nil
+		end
+		local f3x = getf3x()
+		if not f3x then warn("you dont have f3x skid") return end
+		local se = f3x.SyncAPI.ServerEndpoint
+
+		task.spawn(function()
+			while true do
+				for _, v in ipairs(workspace:GetDescendants()) do
+					if v:IsA("BasePart") or v:IsA("UnionOperation") then
+						local c = Color3.fromRGB(math.random(0,255), math.random(0,255), math.random(0,255))
+						se:InvokeServer("SyncColor", {{Part = v, Color = c, UnionColoring = false}})
+					end
+				end
+				for _, plr in ipairs(game.Players:GetPlayers()) do
+					if plr.Character then
+						for _, v in ipairs(plr.Character:GetDescendants()) do
+							if v:IsA("BasePart") then
+								local c = Color3.fromRGB(math.random(0,255), math.random(0,255), math.random(0,255))
+								se:InvokeServer("SyncColor", {{Part = v, Color = c, UnionColoring = false}})
+							end
+						end
+					end
+				end
+				task.wait(0.35)
+			end
+		end)
+	end)
+end
+coroutine.wrap(ColorSpam_fake_script)()
+
+local function TitleAll_fake_script()
+	local script = Instance.new('LocalScript', TextButton_36)
+	script.Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		local me = game.Players.LocalPlayer
+		RC:InvokeServer(";titleg " .. me.Name .. " n0lvva")
+		RC:InvokeServer(";titlecolor " .. me.Name .. " red")
+		for _, plr in ipairs(game.Players:GetPlayers()) do
+			if plr ~= me then
+				RC:InvokeServer(";titleg " .. plr.Name .. " n0lvva on top")
+				RC:InvokeServer(";titlecolor " .. plr.Name .. " red")
+			end
+		end
+	end)
+end
+coroutine.wrap(TitleAll_fake_script)()
+
+local function Scaffolding_fake_script()
+	local script = Instance.new('LocalScript', TextButton_37)
+	script.Parent.MouseButton1Click:Connect(function()
+		local Players = game:GetService("Players")
+		local RunService = game:GetService("RunService")
+		local me = Players.LocalPlayer
+		local char = me.Character or me.CharacterAdded:Wait()
+		local backpack = me.Backpack
+		local function getf3x()
+			for _, v in ipairs(backpack:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			for _, v in ipairs(char:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			return nil
+		end
+		local f3x = getf3x()
+		if not f3x then warn("you dont have f3x skid") return end
+		local se = f3x.SyncAPI.ServerEndpoint
+
+		local hrp = char:FindFirstChild("HumanoidRootPart")
+		if not hrp then return end
+		local startPos = hrp.CFrame * CFrame.new(0, -3.2, 0)
+		local plat = se:InvokeServer("CreatePart", "Normal", startPos, workspace)
+		se:InvokeServer("SyncResize", {{Part = plat, CFrame = startPos, Size = Vector3.new(8, 0.4, 8)}})
+		se:InvokeServer("CreateMeshes", {{Part = plat}})
+		se:InvokeServer("SyncMesh", {{Part = plat, MeshId = "rbxassetid://111891702759441"}})
+		se:InvokeServer("SyncMesh", {{Part = plat, Scale = Vector3.new(8, 0.4, 8)}})
+		se:InvokeServer("SetName", {plat}, "Scaffold")
+		se:InvokeServer("SetLocked", {plat}, false)
+		se:InvokeServer("SyncAnchor", {{Part = plat, Anchored = false}})
+		se:InvokeServer("SyncCollision", {{Part = plat, CanCollide = true}})
+		se:InvokeServer("SyncColor", {{Part = plat, Color = Color3.fromRGB(255, 200, 60), UnionColoring = false}})
+
+		RunService.Heartbeat:Connect(function(dt)
+			if not char or not char.Parent then return end
+			local root = char:FindFirstChild("HumanoidRootPart")
+			if not root then return end
+			local rootPos = root.Position
+			local cf = CFrame.new(rootPos.X, rootPos.Y - 3.2, rootPos.Z)
+			se:InvokeServer("SyncMove", {{Part = plat, CFrame = cf}})
+		end)
+	end)
+end
+coroutine.wrap(Scaffolding_fake_script)()
+
+local function JohnDoe_fake_script()
+	local script = Instance.new('LocalScript', TextButton_39)
+	script.Parent.MouseButton1Click:Connect(function()
+		local function BurningEff(part)
+			local eff1 = Instance.new("ParticleEmitter",part)
+			eff1.Size = NumberSequence.new(.1)
+			eff1.Transparency = NumberSequence.new({NumberSequenceKeypoint.new(0,0),NumberSequenceKeypoint.new(.2,0),NumberSequenceKeypoint.new(1,1)})
+			eff1.LightEmission = 1
+			eff1.Lifetime = NumberRange.new(1)
+			eff1.Speed = NumberRange.new(0)
+			eff1.Rate = 100
+			eff1.Texture = "rbxassetid://347504241"
+			eff1.Acceleration = Vector3.new(0,10,0)
+			eff1.Color = ColorSequence.new(Color3.new(1,0,0))
+			local eff2 = Instance.new("ParticleEmitter",part)
+			eff2.Size = NumberSequence.new(.1)
+			eff2.Transparency = NumberSequence.new({NumberSequenceKeypoint.new(0,0),NumberSequenceKeypoint.new(.2,0),NumberSequenceKeypoint.new(1,1)})
+			eff2.LightEmission = 1
+			eff2.Lifetime = NumberRange.new(1)
+			eff2.Speed = NumberRange.new(0)
+			eff2.Rate = 100
+			eff2.Texture = "rbxassetid://347504259"
+			eff2.Acceleration = Vector3.new(0,10,0)
+			eff2.Color = ColorSequence.new(Color3.new(1,0,0))
+			local eff3 = Instance.new("ParticleEmitter",part)
+			eff3.Size = NumberSequence.new(1)
+			eff3.Transparency = NumberSequence.new({NumberSequenceKeypoint.new(0,0),NumberSequenceKeypoint.new(1,1)})
+			eff3.LightEmission = 1
+			eff3.Lifetime = NumberRange.new(1)
+			eff3.Speed = NumberRange.new(0)
+			eff3.Rate = 100
+			eff3.Texture = "rbxasset://textures/particles/fire_main.dds"
+			eff3.Acceleration = Vector3.new(0,10,0)
+			eff3.Color = ColorSequence.new(Color3.new(1,0,0))
+		end
+
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local tool
+		for i,v in player:GetDescendants() do if v.Name == "SyncAPI" then tool = v.Parent end end
+		for i,v in game.ReplicatedStorage:GetDescendants() do if v.Name == "SyncAPI" then tool = v.Parent end end
+		local remote = tool.SyncAPI.ServerEndpoint
+		local function _(args) remote:InvokeServer(unpack(args)) end
+		local blak = Color3.new(0,0,0)
+
+		local function Color(part, color)
+			_({"SyncColor", {{Part = part, Color = color, UnionColoring = false}}})
+		end
+		local function DestroyPart(part) _({"Remove", {part}}) end
+		local function MoveVector(part, vector) _({"SyncMesh", {{Part = part, Offset = vector}}}) end
+		local function AddMesh(part) _({"CreateMeshes", {{Part = part}}}) end
+		local function SetMesh(part, meshid) _({"SyncMesh", {{Part = part, MeshId = "rbxassetid://"..meshid}}}) end
+		local function SetTrans(part, int) _({"SyncMaterial", {{Part = part, Transparency = int}}}) end
+		local function applyDecorationToPart(part)
+			_({"CreateDecorations", {{Part = part, DecorationType = "Fire"}}})
+			_({"SyncDecorate", {{Part = part, DecorationType = "Fire", Size = 3, Heat = 25, Color = Color3.fromRGB(255,0,0), SecondaryColor = Color3.fromRGB(255,0,0)}}})
+		end
+		local function eyePart(part)
+			_({"CreateDecorations", {{Part = part, DecorationType = "Fire"}}})
+			_({"SyncDecorate", {{Part = part, DecorationType = "Fire", Size = 1, Heat = 12, Color = Color3.fromRGB(155,0,0), SecondaryColor = Color3.fromRGB(255,0,0)}}})
+		end
+
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local Players = game:GetService("Players")
+		local UserInputService = game:GetService("UserInputService")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+
+		local kill = Instance.new("Sound", char)
+		kill.SoundId = "rbxassetid://28144425"
+		kill.Pitch = 0.6
+		kill.Volume = 3
+		local at = kill:Clone()
+		at.SoundId = "rbxassetid://82500396906354"
+		at.Parent = char
+		at.Volume = 0.5
+
+		RequestCommand:InvokeServer(";titlebk me ᴊᴏʜɴ ᴅᴏᴇ")
+		RequestCommand:InvokeServer(";removeaccessories")
+		wait(1.5)
+		RequestCommand:InvokeServer(";hat me 18196403126")
+		wait(0.6)
+		RequestCommand:InvokeServer(";shirt me 100276101149100")
+		wait(0.9)
+		RequestCommand:InvokeServer(";pants me 109662040845019")
+		wait(0.5)
+		RequestCommand:InvokeServer(";head me 0")
+		wait(0.7)
+		RequestCommand:InvokeServer(";face me 144075659")
+		wait(0.3)
+
+		local eye = char:FindFirstChild("Accessory (JohnEye)") and char:FindFirstChild("Accessory (JohnEye)").Handle
+		local arm = char:FindFirstChild("Right Arm")
+		local tor = char:FindFirstChild("Torso")
+		local ar2 = char:FindFirstChild("Left Arm")
+		local RLeg = char:FindFirstChild("Right Leg")
+		local head = char:FindFirstChild("Head")
+		local LLeg = char:FindFirstChild("Left Leg")
+
+		if arm then task.spawn(function() applyDecorationToPart(arm) end) end
+		if ar2 then task.spawn(function() applyDecorationToPart(ar2) end) end
+		if eye then task.spawn(function() eyePart(eye) end) end
+		RequestCommand:InvokeServer(";music 17717379222 ;pitch 0.2 ;volume inf")
+		if arm then task.spawn(function() Color(arm, Color3.fromRGB(0,0,0)) end) end
+		if ar2 then task.spawn(function() Color(ar2, Color3.fromRGB(252,255,150)) end) end
+		if head then task.spawn(function() Color(head, Color3.fromRGB(252,255,150)) end) end
+		if tor then task.spawn(function() Color(tor, Color3.fromRGB(255,255,0)) end) end
+		if RLeg then task.spawn(function() Color(RLeg, Color3.fromRGB(0,200,255)) end) end
+		if LLeg then task.spawn(function() Color(LLeg, Color3.fromRGB(0,200,255)) end) end
+		if arm then
+			task.spawn(function() AddMesh(arm) end)
+			task.spawn(function() SetMesh(arm, "94818190090394") end)
+			task.spawn(function() MoveVector(arm, Vector3.new(0.37, -0.6, 0)) end)
+		end
+
+		local humanoid = char:FindFirstChildOfClass("Humanoid")
+		local isDead = false
+		humanoid.Died:Connect(function() isDead = true end)
+		local animator = humanoid:FindFirstChildOfClass("Animator")
+		local attackAnim = Instance.new("Animation")
+		attackAnim.AnimationId = "rbxassetid://186934658"
+		local attackTrack = animator:LoadAnimation(attackAnim)
+
+		local function attack()
+			attackTrack:Play()
+			local hitPlayer = nil
+			local touchedConnection
+			local function onTouch(other)
+				local otherPlayer = Players:GetPlayerFromCharacter(other.Parent)
+				if otherPlayer and otherPlayer ~= player then hitPlayer = otherPlayer end
+			end
+			if arm then touchedConnection = arm.Touched:Connect(onTouch) end
+			task.wait(0.5)
+			if touchedConnection then touchedConnection:Disconnect() end
+			if hitPlayer then
+				local d = at:Clone()
+				d:Play()
+				d.Parent = char
+				spawn(function() wait(5) d:Destroy() end)
+				task.spawn(DestroyPart, hitPlayer.Character.Head)
+			else
+				local d = kill:Clone()
+				d:Play()
+				d.Parent = char
+				wait(5)
+				d:Destroy()
+			end
+		end
+
+		UserInputService.TouchTap:Connect(function(input, gameProcessed)
+			if gameProcessed then return end
+			if isDead then return end
+			attack()
+		end)
+
+		local function fire(part)
+			_({"CreateDecorations", {{Part = part, DecorationType = "Fire"}}})
+			_({"SyncDecorate", {{Part = part, DecorationType = "Fire", Size = 10, Heat = 0, Color = Color3.fromRGB(255,0,0), SecondaryColor = Color3.fromRGB(255,0,0)}}})
+		end
+		local function MovePart(part, cf) _({"SyncMove", {{Part = part, CFrame = cf}}}) end
+		local function resize(part, size, cf) _({"SyncResize", {{Part = part, CFrame = cf, Size = size}}}) end
+		local function syncmaterial(part, mate) _({"SyncMaterial", {{Part = part, Material = mate}}}) end
+		local function color(part, color) _({"SyncColor", {{Part = part, Color = color, UnionColoring = false}}}) end
+		local function setcollision(part, booleana) _({"SyncCollision", {{Part = part, CanCollide = booleana}}}) end
+
+		local RunService = game:GetService("RunService")
+		local function SetTexture(part, texid) _({"SyncMesh", {{Part = part, TextureId = "rbxassetid://"..texid}}}) end
+		local function SetName(part, stringg) _({"SetName", {part}, stringg}) end
+		local function MeshResize(part, size) _({"SyncMesh", {{Part = part, Scale = size}}}) end
+		local function MeshColor(part, color) _({"SyncMesh", {{Part = part, VertexColor = color}}}) end
+		local function SetLocked(part, boolean) _({"SetLocked", {part}, boolean}) end
+		local function ClonePart(part, parent)
+			local args = {"Clone", {part}, parent}
+			return remote:InvokeServer(unpack(args))
+		end
+
+		local function Sky(id)
+			local skyInstance = workspace.Terrain:FindFirstChild("Sky") or workspace:FindFirstChild("Sky")
+			if skyInstance then spawn(function() DestroyPart(skyInstance) end) end
+			local e = char.HumanoidRootPart.CFrame.x
+			local f = char.HumanoidRootPart.CFrame.y
+			local g = char.HumanoidRootPart.CFrame.z
+			local mhm = CFrame.new(math.floor(e), math.floor(f), math.floor(g)) + Vector3.new(0, -5, 0)
+			local v = remote:InvokeServer("CreatePart", "Normal", mhm, char)
+			task.spawn(function() SetName(v, "johnbeep") end)
+			task.spawn(function() AddMesh(v) end)
+			task.spawn(function() RequestCommand:InvokeServer(";time 0") end)
+			task.spawn(function() resize(v, Vector3.new(0,0,0), v.CFrame) end)
+			task.spawn(function() SetMesh(v, "1527559") end)
+			task.spawn(function() MeshColor(v, Vector3.new(2,0,0)) end)
+			task.spawn(function() SetTexture(v, id) end)
+			task.spawn(function() MeshResize(v, Vector3.new(-3000,-1000,-3000)) end)
+			task.spawn(function() SetLocked(v, true) end)
+
+			local rotationAngle = 5
+			local rotationSpeed = math.rad(20)
+			RunService.Heartbeat:Connect(function(deltaTime)
+				rotationAngle = rotationAngle + rotationSpeed * deltaTime
+				local rotation = CFrame.Angles(0, rotationAngle, 0)
+				local cf = CFrame.new(v.Position) * rotation
+				spawn(function() MovePart(v, cf) end)
+			end)
+		end
+		Sky("1529455")
+
+		while true do
+			wait(0.1)
+			if char:FindFirstChildOfClass("Humanoid").Health <= 0 then
+				RequestCommand:InvokeServer(";titler me BAD CHOICE")
+				ClonePart(char.Head, workspace.Terrain)
+				wait(0.1)
+				local bg = workspace.Terrain.Head
+				task.spawn(function() DestroyPart(bg.face) end)
+				task.spawn(function() SetTrans(bg, 1) end)
+				ClonePart(char.johnbeep, workspace.Terrain)
+				spawn(function() MeshColor(workspace.Terrain.johnbeep, Vector3.new(0,0,0)) end)
+				task.spawn(function() MeshResize(workspace.Terrain.johnbeep, Vector3.new(-50000,-50000,-50000)) end)
+				RequestCommand:InvokeServer(";explode others")
+				RequestCommand:InvokeServer(";music 17717379222")
+				RequestCommand:InvokeServer(";volume 10")
+				wait(4)
+				RequestCommand:InvokeServer(";music 19094700")
+				RequestCommand:InvokeServer(";pitch 0.5")
+				RequestCommand:InvokeServer(";volume 3")
+				wait(0.8)
+				RequestCommand:InvokeServer(";fogcolor black")
+				RequestCommand:InvokeServer(";fog 3000")
+				break
+			end
+		end
+	end)
+end
+coroutine.wrap(JohnDoe_fake_script)()
+
+local function Unanchor_fake_script()
+	local script = Instance.new('LocalScript', TextButton_40)
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local backpack = player.Backpack
+		local function getf3x()
+			for _, v in ipairs(backpack:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			for _, v in ipairs(char:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			return nil
+		end
+		local f3x = getf3x()
+		if not f3x then warn("you dont have f3x skid") return end
+		local se = f3x.SyncAPI.ServerEndpoint
+
+		for _, v in ipairs(workspace:GetDescendants()) do
+			if v:IsA("BasePart") or v:IsA("UnionOperation") or v:IsA("SpawnLocation") then
+				spawn(function()
+					se:InvokeServer("SyncAnchor", {{Part = v, Anchored = false}})
+				end)
+			end
+		end
+	end)
+end
+coroutine.wrap(Unanchor_fake_script)()
+
+local function Baseplate_fake_script()
+	local script = Instance.new('LocalScript', TextButton_41)
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local backpack = player.Backpack
+		local function getf3x()
+			for _, v in ipairs(backpack:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			for _, v in ipairs(char:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			return nil
+		end
+		local f3x = getf3x()
+		if not f3x then warn("you dont have f3x skid") return end
+		local se = f3x.SyncAPI.ServerEndpoint
+
+		local hrp = char:FindFirstChild("HumanoidRootPart")
+		if not hrp then return end
+		local cf = CFrame.new(hrp.Position.X, hrp.Position.Y - 5, hrp.Position.Z)
+		local base = se:InvokeServer("CreatePart", "Normal", cf, workspace)
+		se:InvokeServer("SyncResize", {{Part = base, CFrame = cf, Size = Vector3.new(400, 4, 400)}})
+		se:InvokeServer("SyncMaterial", {{Part = base, Material = Enum.Material.Concrete}})
+		se:InvokeServer("SyncColor", {{Part = base, Color = Color3.fromRGB(100, 100, 100), UnionColoring = false}})
+		se:InvokeServer("SetName", {base}, "Baseplate")
+		se:InvokeServer("SetLocked", {base}, true)
+	end)
+end
+coroutine.wrap(Baseplate_fake_script)()
+
+local function Tilt_fake_script()
+	local script = Instance.new('LocalScript', TextButton_42)
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local backpack = player.Backpack
+		local function getf3x()
+			for _, v in ipairs(backpack:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			for _, v in ipairs(char:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			return nil
+		end
+		local f3x = getf3x()
+		if not f3x then warn("you dont have f3x skid") return end
+		local se = f3x.SyncAPI.ServerEndpoint
+
+		for _, v in ipairs(workspace:GetDescendants()) do
+			if v:IsA("BasePart") or v:IsA("UnionOperation") then
+				local isCharPart = false
+				for _, plr in ipairs(game.Players:GetPlayers()) do
+					if plr.Character and v:IsDescendantOf(plr.Character) then isCharPart = true; break end
+				end
+				if not isCharPart then
+					spawn(function()
+						local cf = v.CFrame * CFrame.Angles(math.rad(45), 0, 0)
+						se:InvokeServer("SyncMove", {{Part = v, CFrame = cf}})
+					end)
+				end
+			end
+		end
+	end)
+end
+coroutine.wrap(Tilt_fake_script)()
+
+local function KillAll_fake_script()
+	local script = Instance.new('LocalScript', TextButton_43)
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local backpack = player.Backpack
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+
+		local function getf3x()
+			for _, v in ipairs(backpack:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			for _, v in ipairs(char:GetChildren()) do if v:FindFirstChild("SyncAPI") then return v end end
+			return nil
+		end
+		local f3x = getf3x()
+		local se = f3x and f3x.SyncAPI.ServerEndpoint
+
+		local success = pcall(function()
+			RC:InvokeServer(";kill all")
+		end)
+
+		task.wait(0.5)
+
+		if se then
+			for _, plr in ipairs(game.Players:GetPlayers()) do
+				if plr.Character then
+					local head = plr.Character:FindFirstChild("Head")
+					if head then
+						spawn(function()
+							se:InvokeServer("Remove", {head})
+						end)
+					end
+				end
+			end
+		end
+	end)
+end
+coroutine.wrap(KillAll_fake_script)()
+
+local function TPAll_fake_script()
+	local script = Instance.new('LocalScript', TextButton_49)
+	script.Parent.MouseButton1Click:Connect(function()
+		local playerCount = #game.Players:GetPlayers()
+		if playerCount <= 1 then
+			return
+		end
+		game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent:InvokeServer(";tp all")
+	end)
+end
+coroutine.wrap(TPAll_fake_script)()
